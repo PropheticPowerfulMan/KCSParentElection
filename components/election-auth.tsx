@@ -1,4 +1,5 @@
 "use client";
+import RoleManual from './RoleManual';
 import {createContext,useContext,useEffect,useRef,useState,type ReactNode} from 'react';
 import {usePathname,useRouter} from 'next/navigation';
 import {Loader2,LogIn,RefreshCw,ShieldCheck} from 'lucide-react';
@@ -31,5 +32,5 @@ export function ElectionAccessGate({children}:{children:ReactNode}){
  if(entry)return <AccessContext.Provider value={empty}>{children}</AccessContext.Provider>;
  const allowed:ElectionSession[]=kind==='ADMIN'||privateVoter?[kind]:[kind,'ADMIN'];
  if(state.status!=='ready'||!state.access.audience||!allowed.includes(state.access.audience)||state.token!==getElectionToken(state.access.audience))return <main className="ev-app ev-auth-gate"><section className="ev-card ev-auth-check"><ShieldCheck size={34}/><span className="ev-kicker">KCS ORBIT</span><h1>{state.status==='unavailable'?tr('Vérifions votre connexion.','Let’s check your connection.'):tr('Votre espace électoral sécurisé.','Your secure election workspace.')}</h1><p>{state.status==='unavailable'?tr('Le serveur n’a pas confirmé votre session. Aucune donnée électorale n’est affichée.','The server has not confirmed your session. Electoral data is kept hidden.'):tr('Vérification de votre identité institutionnelle…','Verifying your institutional identity…')}</p>{state.status==='unavailable'?<div className="ev-hero-actions"><button className="ev-button" onClick={()=>setRevision(v=>v+1)}><RefreshCw size={16}/>{tr('Réessayer','Retry')}</button><button className="ev-button secondary" onClick={()=>{clearElectionSessions();location.replace(electionLogin(kind))}}><LogIn size={16}/>{tr('Se connecter','Sign in')}</button></div>:<Loader2 className="ev-spin"/>}</section></main>;
- return <AccessContext.Provider value={state.access}><div className="ev-protected-content">{children}</div></AccessContext.Provider>;
+ return <AccessContext.Provider value={state.access}><div className="ev-protected-content"><RoleManual/>{children}</div></AccessContext.Provider>;
 }
