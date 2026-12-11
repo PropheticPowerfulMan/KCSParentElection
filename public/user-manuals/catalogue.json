@@ -1,0 +1,134 @@
+[
+  {
+    "app": "parent-election",
+    "role": "admin",
+    "language": "en",
+    "roleLabel": "Election administration",
+    "edition": "2026.12 / 10-12-2026",
+    "file": "documents/parent-election-admin-en-80c42695d584.pdf",
+    "downloadName": "KCS-parent-election-admin-Manual-EN.pdf",
+    "sha256": "80c42695d5840c66f207324a51dbbf3ab490b8f636b7be4d7ab4655679572032",
+    "pages": 10
+  },
+  {
+    "app": "parent-election",
+    "role": "admin",
+    "language": "fr",
+    "roleLabel": "Administration du scrutin",
+    "edition": "2026.12 / 10-12-2026",
+    "file": "documents/parent-election-admin-fr-c61ef529e039.pdf",
+    "downloadName": "KCS-parent-election-admin-Manual-FR.pdf",
+    "sha256": "c61ef529e039406d2640a51852e4a3e7eaf840c2a362002971726ac4cb20ca2f",
+    "pages": 10
+  },
+  {
+    "app": "parent-election",
+    "role": "observer",
+    "language": "en",
+    "roleLabel": "Principal and ST - observation",
+    "edition": "2026.12 / 10-12-2026",
+    "file": "documents/parent-election-observer-en-c8ef9ec3e173.pdf",
+    "downloadName": "KCS-parent-election-observer-Manual-EN.pdf",
+    "sha256": "c8ef9ec3e17300a131f1062fab90d00296c1010f439abdb66cec2619d82b15a1",
+    "pages": 9
+  },
+  {
+    "app": "parent-election",
+    "role": "observer",
+    "language": "fr",
+    "roleLabel": "Principal et ST - consultation",
+    "edition": "2026.12 / 10-12-2026",
+    "file": "documents/parent-election-observer-fr-a4e808930e65.pdf",
+    "downloadName": "KCS-parent-election-observer-Manual-FR.pdf",
+    "sha256": "a4e808930e655d42f48be76d82629b4c93633e3bacb3c67a4b93cf190705ee57",
+    "pages": 9
+  },
+  {
+    "app": "parent-election",
+    "role": "voter",
+    "language": "en",
+    "roleLabel": "Parent voter",
+    "edition": "2026.12 / 10-12-2026",
+    "file": "documents/parent-election-voter-en-16b07334ce7c.pdf",
+    "downloadName": "KCS-parent-election-voter-Manual-EN.pdf",
+    "sha256": "16b07334ce7caaf555b08bd1acf400fa5cbf5793e9e52c236cbdf839f2ba4950",
+    "pages": 11
+  },
+  {
+    "app": "parent-election",
+    "role": "voter",
+    "language": "fr",
+    "roleLabel": "Parent électeur",
+    "edition": "2026.12 / 10-12-2026",
+    "file": "documents/parent-election-voter-fr-42b698cb6906.pdf",
+    "downloadName": "KCS-parent-election-voter-Manual-FR.pdf",
+    "sha256": "42b698cb69068fb4861b5731c2137901f6909d8b9e82fad841551b5ded34ddfa",
+    "pages": 11
+  },
+  {
+    "app": "student-election",
+    "role": "admin",
+    "language": "en",
+    "roleLabel": "Election administration",
+    "edition": "2026.12 / 10-12-2026",
+    "file": "documents/student-election-admin-en-fa4fedae85a7.pdf",
+    "downloadName": "KCS-student-election-admin-Manual-EN.pdf",
+    "sha256": "fa4fedae85a754c54cf2f80c971b832653ce5609e530a49444dd4c534af32cee",
+    "pages": 10
+  },
+  {
+    "app": "student-election",
+    "role": "admin",
+    "language": "fr",
+    "roleLabel": "Administration du scrutin",
+    "edition": "2026.12 / 10-12-2026",
+    "file": "documents/student-election-admin-fr-d841d14aa335.pdf",
+    "downloadName": "KCS-student-election-admin-Manual-FR.pdf",
+    "sha256": "d841d14aa335ac5708953129a53eb9ed9b755fe7a42d2382ca3e4c84921ccecc",
+    "pages": 10
+  },
+  {
+    "app": "student-election",
+    "role": "observer",
+    "language": "en",
+    "roleLabel": "Principal and ST - observation",
+    "edition": "2026.12 / 10-12-2026",
+    "file": "documents/student-election-observer-en-318bf2841b9c.pdf",
+    "downloadName": "KCS-student-election-observer-Manual-EN.pdf",
+    "sha256": "318bf2841b9caa781cfa40e7a79637db0272a6fb04bbbb91bf5f31c2ea5b2004",
+    "pages": 9
+  },
+  {
+    "app": "student-election",
+    "role": "observer",
+    "language": "fr",
+    "roleLabel": "Principal et ST - consultation",
+    "edition": "2026.12 / 10-12-2026",
+    "file": "documents/student-election-observer-fr-744af0ebf7ba.pdf",
+    "downloadName": "KCS-student-election-observer-Manual-FR.pdf",
+    "sha256": "744af0ebf7bafe3293a3f6658c251c717d783ca7d887d977fea8a7f0add0572a",
+    "pages": 9
+  },
+  {
+    "app": "student-election",
+    "role": "voter",
+    "language": "en",
+    "roleLabel": "Student voter",
+    "edition": "2026.12 / 10-12-2026",
+    "file": "documents/student-election-voter-en-57d7b1bb75a5.pdf",
+    "downloadName": "KCS-student-election-voter-Manual-EN.pdf",
+    "sha256": "57d7b1bb75a5b8a5eced2ccd5d8c8d4cd0b2ae2894f7e2a136f721cd93c6781b",
+    "pages": 11
+  },
+  {
+    "app": "student-election",
+    "role": "voter",
+    "language": "fr",
+    "roleLabel": "Élève électeur",
+    "edition": "2026.12 / 10-12-2026",
+    "file": "documents/student-election-voter-fr-7092c3f9d1e0.pdf",
+    "downloadName": "KCS-student-election-voter-Manual-FR.pdf",
+    "sha256": "7092c3f9d1e048a325a775856f2f48fbfc111960f2349b6c1c0ac1a8d6f05955",
+    "pages": 11
+  }
+]
